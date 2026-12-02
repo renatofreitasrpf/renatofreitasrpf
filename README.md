@@ -20,17 +20,17 @@ Atualmente, estou desenvolvendo projetos práticos para fortalecer meu portfóli
 
 Aplicação de controle financeiro pessoal desenvolvida com React, TypeScript e Tailwind CSS.
 
-- Tecnologias: React, TypeScript e Tailwind CSS.
-- Código-fonte: [repositório](https://github.com/renatofreitasrpf/FinanceFlow-BETA)
-- Demonstração: [Acessar projeto](https://renatofreitasrpf.github.io/FinanceFlow-BETA/)
+- **Tecnologias:** React, TypeScript e Tailwind CSS.
+- **Código-fonte:** [GitHub](https://github.com/renatofreitasrpf/FinanceFlow-BETA)
+- **Demonstração:** [Visualizar projeto](https://renatofreitasrpf.github.io/FinanceFlow-BETA/)
 
 **Café com Gatos**
 
 Site institucional responsivo desenvolvido com HTML, CSS e JavaScript.
 
-- Tecnologias: HTML5, CSS3 e JavaScript.
-- Código-fonte: [repositório](https://github.com/renatofreitasrpf/Cafe-com-Gatos)
-- Demonstração:[Acessar projeto](https://renatofreitasrpf.github.io/Cafe-com-Gatos/)
+- **Tecnologias:** HTML5, CSS3 e JavaScript.
+- **Código-fonte:** [GitHub](https://github.com/renatofreitasrpf/Cafe-com-Gatos)
+- **Demonstração:** [Visualizar projeto](https://renatofreitasrpf.github.io/Cafe-com-Gatos/)
 
 ### 🎯 Objetivo profissional
 
@@ -38,5 +38,5 @@ Busco uma oportunidade como Desenvolvedor Front-end Júnior, onde possa contribu
 
 ### 📫 Contato
 
-- LinkedIn: https://www.linkedin.com/in/renatopfreitas/ 
-- GitHub: https://github.com/renatofreitasrpf
+- LinkedIn: https://www.linkedin.com/in/renatopfreitas/
+- GitHub: https://github.com/renatofreitasrpf)
