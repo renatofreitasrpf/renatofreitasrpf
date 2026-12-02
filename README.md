@@ -17,10 +17,20 @@ Atualmente, estou desenvolvendo projetos práticos para fortalecer meu portfóli
 ### 🚀 Projetos em destaque
 
 **FinanceFlow**
+
 Aplicação de controle financeiro pessoal desenvolvida com React, TypeScript e Tailwind CSS.
 
+- Tecnologias: React, TypeScript e Tailwind CSS.
+- Código-fonte: [repositório](https://github.com/renatofreitasrpf/FinanceFlow-BETA)
+- Demonstração: [Acessar projeto](https://renatofreitasrpf.github.io/FinanceFlow-BETA/)
+
 **Café com Gatos**
+
 Site institucional responsivo desenvolvido com HTML, CSS e JavaScript.
+
+- Tecnologias: HTML5, CSS3 e JavaScript.
+- Código-fonte: [repositório](https://github.com/renatofreitasrpf/Cafe-com-Gatos)
+- Demonstração:[Acessar projeto](https://renatofreitasrpf.github.io/Cafe-com-Gatos/)
 
 ### 🎯 Objetivo profissional
 
