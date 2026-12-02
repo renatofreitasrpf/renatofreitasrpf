@@ -39,4 +39,4 @@ Busco uma oportunidade como Desenvolvedor Front-end Júnior, onde possa contribu
 ### 📫 Contato
 
 - LinkedIn: https://www.linkedin.com/in/renatopfreitas/
-- GitHub: https://github.com/renatofreitasrpf)
+- GitHub: https://github.com/renatofreitasrpf
