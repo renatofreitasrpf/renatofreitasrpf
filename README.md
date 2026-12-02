@@ -86,8 +86,8 @@ Coleção organizada de soluções para problemas da plataforma Beecrowd.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=renatofreitasrpf&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renatofreitasrpf&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+<img height="170" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+<img height="170" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 
 </div>
 
