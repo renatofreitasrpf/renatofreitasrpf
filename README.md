@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Front-end · React & TypeScript
 
-**Português** · [English](./README.en.md)
+São Carlos, SP · **Português** · [English](./README.en.md)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatopfreitas/)
 [![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./cv/RenatoFreitas-CV.pdf)
@@ -70,7 +70,7 @@ HTML5 · CSS3 · JavaScript
 
 ### Outros repositórios
 
-**Beecrowd Solutions** — soluções de problemas da plataforma Beecrowd em C, Java, Python e JavaScript, organizadas por categoria.
+**Beecrowd Solutions** — 142 problemas da plataforma Beecrowd resolvidos em C e JavaScript, organizados por categoria.
 [![Código](https://img.shields.io/badge/Código-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/renatofreitasrpf/Beecrowd-Solutions)
 
 ---
