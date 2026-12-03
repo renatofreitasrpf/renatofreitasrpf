@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - README.md
+      - .github/workflows/github-stats.yml
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
@@ -26,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=issues,contribs&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
