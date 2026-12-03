@@ -7,7 +7,7 @@
 [Português](./README.md) · **English**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatopfreitas/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renatofreitas.rpf@gmail.com)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9%20(PT--BR)-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./cv/RenatoFreitas-CV.pdf)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/renatofreitasrpf)
 
 </div>
@@ -135,5 +135,6 @@ Open to opportunities, networking and collaborative projects.
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renatopfreitas/)
 [![Send email](https://img.shields.io/badge/Send_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:renatofreitas.rpf@gmail.com)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9%20(PT--BR)-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./cv/RenatoFreitas-CV.pdf)
 
 </div>
