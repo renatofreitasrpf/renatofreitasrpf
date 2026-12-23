@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Renato Freitas&#39; GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 309, Total PRs: 33</desc>
+        <title id="titleId">Renato Freitas&#39; GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 323, Total PRs: 39</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 220.18453287780846;
+        stroke-dashoffset: 216.6842750722053;
       }
     }
   
@@ -184,7 +184,7 @@
         x="174.01"
         y="12.5"
         data-testid="commits"
-      >309</text>
+      >323</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs"
-      >33</text>
+      >39</text>
     </g>
   </g>
     </svg>
